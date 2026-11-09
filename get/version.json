@@ -1,9 +1,9 @@
 {
- "version": "2026.11.07.4",
+ "version": "2026.11.09.1",
  "url": "DSS_UPDATE.zip",
- "sha256": "374028fd11e993afac3876b2ec045f0fca5e087053fd29d622d508836d891aa6",
- "sig": "HRsIKrDwYB0rOreRtOapCJ3In5DFDwekP+bOClRQvE1p2yZTq5Fg+vRhM+z4jfshGy0QEeEVz5zw6Nqh08+SDA==",
+ "sha256": "385d0c393fee141ccfa26f5a0db8bc7a4752ba9932af108be5f7c5d9a0dfed26",
+ "sig": "vSccrTPhywNzBIFNJeEQKHFjyc8wPMvPYwci4UOVy98A794e6sdD1uS+z1hvrJhWBkXtGmikWZk7AHq+NzNiDg==",
  "min_runtime": 1,
- "notes": "نسخة العرض التجريبية بالإصدار الفعلي؛ إصلاح اسم المؤسسة والسنة الدراسية في لوحة القيادة",
+ "notes": "استيراد ذكي بمؤشر تقدم، حسابات مولّدة محفوظة، بطاقات مطابقة، بوابات دخول/خروج منفصلة، قوائم رسمية",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
