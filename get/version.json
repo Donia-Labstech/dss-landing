@@ -1,9 +1,9 @@
 {
- "version": "2026.12.05.2",
+ "version": "2026.12.05.3",
  "url": "DSS_UPDATE.zip",
- "sha256": "e0b8463c0279e156cf68ce21177c449aee82ed36388bc4c80f22b61111625897",
- "sig": "xuwYPkz128dSpaRRgtMV2RKvkqt0Qws/zoIPd/KtZ7FadzbDtvcExHq0r7BKXrOPXxJ/0kLyZU5pFdjNujRwBg==",
+ "sha256": "51ea22358797ec19333c5e64683d22df46fa90891b46ae64ac12e3dda0d261d7",
+ "sig": "8x2Q6pO5kIrzItbMt+k5jn2hasCdiwcADzkUntCPG5UFfsYQzsKZeic2+7W8uwd2twnPfE7kgRnDf67N7bonCQ==",
  "min_runtime": 1,
- "notes": "الجولة 34 (تصحيحات): عدّاد المستخدمين، بطاقات الدخول المحفوظة، صوت المساعد الذكي",
+ "notes": "الجولة 35: الإشعار الثالث، المراجع القانونية، الاختبارات والحراسة",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
