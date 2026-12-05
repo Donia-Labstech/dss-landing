@@ -1,9 +1,9 @@
 {
- "version": "2026.11.14.1",
+ "version": "2026.12.05.1",
  "url": "DSS_UPDATE.zip",
- "sha256": "9a3903c3dd05c5ffcf551a23823d471ea604c1d2b720439961ca3cee6b178da3",
- "sig": "Wt/cLLKfMemcQ6stQ4YIp08MnYRlW7CcanH+WfvDglgWF27+XCi+SRibyorPfifp17tO+uVVonmZHHhTkR4sDA==",
+ "sha256": "67f8f01f01608ecee462523f063a2561961e70fc99217328955d10b3ea5e7a03",
+ "sig": "jArFjQ1QCFd5cEzumwEnnqJQ2ViAvFXGQCxjRZM0i3eOdrzUO7FDiOCWfye5oCPn1Smuy++kzLaCD0aH2Wd2AQ==",
  "min_runtime": 1,
- "notes": "الجولة 33: تدقيق وصلاحيات، نسخ احتياطي واسترجاع، محرك مواقيت جديد (CSV/أوراق/تعارضات/تقرير)، كشف نقاط مطابق للمرجع، قوائم وحصيلة وشطب وقمصان، مساعد حسب الدور",
+ "notes": "الجولة 34: ترخيص ثابت، استيراد النتائج وحجز النقاط، ربط البوابة والمطعم بالتقارير، صوت",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
