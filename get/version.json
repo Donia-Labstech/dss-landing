@@ -1,9 +1,9 @@
 {
- "version": "2026.12.05.3",
+ "version": "2026.12.06.1",
  "url": "DSS_UPDATE.zip",
- "sha256": "51ea22358797ec19333c5e64683d22df46fa90891b46ae64ac12e3dda0d261d7",
- "sig": "8x2Q6pO5kIrzItbMt+k5jn2hasCdiwcADzkUntCPG5UFfsYQzsKZeic2+7W8uwd2twnPfE7kgRnDf67N7bonCQ==",
+ "sha256": "c83c24423bcbd917cddffc088520145331abc896307a9adb9d0b04390cfb1ef0",
+ "sig": "YbbYR1gWICZA+9mimzh25Ep2rLD4/ueKA5tN+rP6FlheshLQZADkvLmHHfnVfmBukbCYiBm61n+myz7lHnM3Bw==",
  "min_runtime": 1,
- "notes": "الجولة 35: الإشعار الثالث، المراجع القانونية، الاختبارات والحراسة",
+ "notes": "الجولة 36: قراءة البطاقات (AZERTY/عربي) وسلامة أعداد التلاميذ",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
