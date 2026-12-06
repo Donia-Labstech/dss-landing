@@ -1,9 +1,9 @@
 {
- "version": "2026.12.06.4",
+ "version": "2026.12.06.5",
  "url": "DSS_UPDATE.zip",
- "sha256": "af1e74a21238c4d1fcb481218ed5c2e779281ed6c27477de4fd28ae7e090e758",
- "sig": "MCKvELZd63vArMHYn3XBny7A1ry4cprhARZwISwXPQii6DNE0iFD8JLLM1xBFZekZMaVHVLPcuF+JRe70euWDg==",
+ "sha256": "c7f5ee9f2d5c2eac1f41c6ad03c34fcfb33ec7cd879e71ac08de8da5f8bdf4ba",
+ "sig": "UyyetbZfMh7UssEBSCBjPpGhFKhB5jb//gFLs/ihX4Ic35BbwObWQHDeG/vz93+25FEhAtjKw8JTkRxiiVUBDw==",
  "min_runtime": 1,
- "notes": "بصمة القاعدة في لوحة القيادة لمقارنة الجهازين",
+ "notes": "إصلاح فشل حذف التلاميذ وتصفيرهم",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
