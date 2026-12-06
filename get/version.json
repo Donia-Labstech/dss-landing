@@ -1,9 +1,9 @@
 {
- "version": "2026.12.06.2",
+ "version": "2026.12.06.3",
  "url": "DSS_UPDATE.zip",
- "sha256": "4bebbbc2c22d5d5eae8287d4da1531c20ddf8db292b1fbebed276520db105a6c",
- "sig": "zdwlTEZwgtbLrSBVaxLRyvLAZm63d9AwJjgC7wYEtIKr36CBnWwA6UEaqhGtgPBJrHHe23CsqIhIbtOAwLQNCg==",
+ "sha256": "7f1d694b4b2546d1f693b30ca1a96073fd51ee3e84514b770bd398c37bdf3c25",
+ "sig": "QIcCwqB5uQGfisq2hmJi08cVmQ+82gYPWsHL5cv+3QlckaLazFJJB4I11fjaOzbfKDY3la2oXHBz3JY6IJSkAQ==",
  "min_runtime": 1,
- "notes": "الجولة 36 (تصحيح): المسح لا يخمّن اسماً + وقت المطعم من الإعدادات",
+ "notes": "نقل قاعدة البيانات بين الأجهزة: رفع نسخة احتياطية من جهاز آخر",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
