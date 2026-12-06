@@ -1,9 +1,9 @@
 {
- "version": "2026.12.06.1",
+ "version": "2026.12.06.2",
  "url": "DSS_UPDATE.zip",
- "sha256": "c83c24423bcbd917cddffc088520145331abc896307a9adb9d0b04390cfb1ef0",
- "sig": "YbbYR1gWICZA+9mimzh25Ep2rLD4/ueKA5tN+rP6FlheshLQZADkvLmHHfnVfmBukbCYiBm61n+myz7lHnM3Bw==",
+ "sha256": "4bebbbc2c22d5d5eae8287d4da1531c20ddf8db292b1fbebed276520db105a6c",
+ "sig": "zdwlTEZwgtbLrSBVaxLRyvLAZm63d9AwJjgC7wYEtIKr36CBnWwA6UEaqhGtgPBJrHHe23CsqIhIbtOAwLQNCg==",
  "min_runtime": 1,
- "notes": "الجولة 36: قراءة البطاقات (AZERTY/عربي) وسلامة أعداد التلاميذ",
+ "notes": "الجولة 36 (تصحيح): المسح لا يخمّن اسماً + وقت المطعم من الإعدادات",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
