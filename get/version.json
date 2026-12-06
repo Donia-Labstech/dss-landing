@@ -1,9 +1,9 @@
 {
- "version": "2026.12.06.3",
+ "version": "2026.12.06.4",
  "url": "DSS_UPDATE.zip",
- "sha256": "7f1d694b4b2546d1f693b30ca1a96073fd51ee3e84514b770bd398c37bdf3c25",
- "sig": "QIcCwqB5uQGfisq2hmJi08cVmQ+82gYPWsHL5cv+3QlckaLazFJJB4I11fjaOzbfKDY3la2oXHBz3JY6IJSkAQ==",
+ "sha256": "af1e74a21238c4d1fcb481218ed5c2e779281ed6c27477de4fd28ae7e090e758",
+ "sig": "MCKvELZd63vArMHYn3XBny7A1ry4cprhARZwISwXPQii6DNE0iFD8JLLM1xBFZekZMaVHVLPcuF+JRe70euWDg==",
  "min_runtime": 1,
- "notes": "نقل قاعدة البيانات بين الأجهزة: رفع نسخة احتياطية من جهاز آخر",
+ "notes": "بصمة القاعدة في لوحة القيادة لمقارنة الجهازين",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
