@@ -1,9 +1,9 @@
 {
- "version": "2026.12.06.5",
+ "version": "2026.12.06.6",
  "url": "DSS_UPDATE.zip",
- "sha256": "c7f5ee9f2d5c2eac1f41c6ad03c34fcfb33ec7cd879e71ac08de8da5f8bdf4ba",
- "sig": "UyyetbZfMh7UssEBSCBjPpGhFKhB5jb//gFLs/ihX4Ic35BbwObWQHDeG/vz93+25FEhAtjKw8JTkRxiiVUBDw==",
+ "sha256": "8953062f2bee0d6053a08ecb9b4c32ff28448e8f1de3ca4d1e9e41d69a27e637",
+ "sig": "JFccgZ8iO6ENTyvkd1idbUFuAp7n23WRBfimaP2T77X/NROSyxQverxL1taIEF99EHKVHegA8e7JNEIkfNipDg==",
  "min_runtime": 1,
- "notes": "إصلاح فشل حذف التلاميذ وتصفيرهم",
+ "notes": "حالة أول أكتوبر بنموذج الوزارة + استيراد جدول الاختبارات وتوليد الحراسة",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
