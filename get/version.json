@@ -1,9 +1,9 @@
 {
- "version": "2026.12.06.7",
+ "version": "2026.12.12.2",
  "url": "DSS_UPDATE.zip",
- "sha256": "c12b9494a9a27008447eea05927431cf54ec50749d8609089db2e91f87355971",
- "sig": "YWL9ctrO1HncCxEior2wzmZEx5tDBTeFueTcu6mgPEqZ4thRXxQ5nAPnhWtbSXx2QRU6smtcqPBZc27RpXjYAA==",
+ "sha256": "9dbb45d4206aec30fec760982386870858eb204c9138cedda788298078b5b83f",
+ "sig": "CwjZ9GOXxEKuSAQJ/nqc7UoW9RSMnoZkIMrgOYXaHCwKmIrhBqabJfBfchIC8FqmzLHd2lQXBMCuHaErE/ryAA==",
  "min_runtime": 1,
- "notes": "تشخيص الترخيص على شاشة القفل وبديل لقراءة معرّف الجهاز",
+ "notes": "الواجهة الرئيسية بالأيقونات",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
