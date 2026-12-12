@@ -1,9 +1,9 @@
 {
- "version": "2026.12.12.2",
+ "version": "2026.12.12.3",
  "url": "DSS_UPDATE.zip",
- "sha256": "9dbb45d4206aec30fec760982386870858eb204c9138cedda788298078b5b83f",
- "sig": "CwjZ9GOXxEKuSAQJ/nqc7UoW9RSMnoZkIMrgOYXaHCwKmIrhBqabJfBfchIC8FqmzLHd2lQXBMCuHaErE/ryAA==",
+ "sha256": "8d326cfb53a26451600dd05b835bd9acdf9e63efd8656295edaeeaaf2172e4b4",
+ "sig": "VR8xhP6L8KAFYvXKeT9Gucjp6iOr1t8JGGHrQwB0d+CXkHJBtFRfREBawXQe5CWaELi7EuQVPs+ybWXHB14wAg==",
  "min_runtime": 1,
- "notes": "الواجهة الرئيسية بالأيقونات",
+ "notes": "واجهة رئيسية احترافية بالشعار",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
