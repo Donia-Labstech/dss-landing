@@ -1,9 +1,9 @@
 {
- "version": "2026.12.12.5",
+ "version": "2026.12.12.6",
  "url": "DSS_UPDATE.zip",
- "sha256": "08c088d97cdc7017137a477ba440a4c24cb2333006bbc10c564acedd638063cf",
- "sig": "EzRVQoAa5Prlx6JPf1KhPO3/yeLZ8jfjHzVY+w40+qSAFSSx0CRUvYtj+x9ZkqdDTokb1OE6Wf9mdP2OPENMCQ==",
+ "sha256": "ad5853b009237fc794447fb29e6a96dd428b5cc53c6a1cc91996c74b816707bb",
+ "sig": "lQRRnciBGJHF8BmZLDk6MvCkCpaUEJinEScN/Q4WXbPIPn6gpK6osfsXTxFGpSAixnGwry+xm7bxbofSN157BA==",
  "min_runtime": 1,
- "notes": "إصلاح تجمّد زر الدفتر الإحصائي",
+ "notes": "الدفتر الإحصائي ذكي + زر العودة + التقرير العام",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
