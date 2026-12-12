@@ -1,9 +1,9 @@
 {
- "version": "2026.12.12.3",
+ "version": "2026.12.12.4",
  "url": "DSS_UPDATE.zip",
- "sha256": "8d326cfb53a26451600dd05b835bd9acdf9e63efd8656295edaeeaaf2172e4b4",
- "sig": "VR8xhP6L8KAFYvXKeT9Gucjp6iOr1t8JGGHrQwB0d+CXkHJBtFRfREBawXQe5CWaELi7EuQVPs+ybWXHB14wAg==",
+ "sha256": "4bff9cb62b5df13b8e374a075996e828e338fa77cb0bfcc64b81bda574f708bf",
+ "sig": "YZ47QV2wcb5kkH388PWIEEzVLquyG7zfjY62A06AEd5aAhZV++ACGTFjTUnELp7URdurt/SBbdwpVRuOeQIbBg==",
  "min_runtime": 1,
- "notes": "واجهة رئيسية احترافية بالشعار",
+ "notes": "المناداة الصوتية + الاستماع للدليل + النسخة التجريبية",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
