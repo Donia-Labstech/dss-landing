@@ -1,9 +1,9 @@
 {
- "version": "2026.12.13.2",
+ "version": "2026.12.13.3",
  "url": "DSS_UPDATE.zip",
- "sha256": "d53919c6ed4e0491f4a38bab420842b1f326b5d926b9228eb4f834acc0b81a12",
- "sig": "MW1RSfkxoW4wBhSZkVXWnkOMVeWmKAMseBJZQsUGuno72Ag/mW5f25zzcmVbdvf0TPAST/25BMQKN2M/BhaJCQ==",
+ "sha256": "1ed419b94906366010b989629f9b60817150fda6a4b9d5cad29fad5e50910c35",
+ "sig": "fM1lpGd+eMey+on9llFMyg/Dxx6waBaZvANuW+Us2Kj9vY1WBTswwsyTfSs1dA0+ab7AqRtDp1HWWupuDHlCAQ==",
  "min_runtime": 1,
- "notes": "exams, groups, invigilation",
+ "notes": "statistics and reports fix",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
