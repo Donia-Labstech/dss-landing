@@ -1,9 +1,9 @@
 {
- "version": "2026.12.12.6",
+ "version": "2026.12.13.1",
  "url": "DSS_UPDATE.zip",
- "sha256": "ad5853b009237fc794447fb29e6a96dd428b5cc53c6a1cc91996c74b816707bb",
- "sig": "lQRRnciBGJHF8BmZLDk6MvCkCpaUEJinEScN/Q4WXbPIPn6gpK6osfsXTxFGpSAixnGwry+xm7bxbofSN157BA==",
+ "sha256": "9a102e83dd0ce18e1471c739f28c05c9fe916c2260266b40ee40b16916717c0b",
+ "sig": "cVr4EkppZWaOXH6Ls20C20nCEoOWwROwyIflnxxtBi8CMpe2wB6P8uqgoZ3RsG+pvmOUYEobQeHsljIJGK6vCw==",
  "min_runtime": 1,
- "notes": "الدفتر الإحصائي ذكي + زر العودة + التقرير العام",
+ "notes": "security, timetable, early warning",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
