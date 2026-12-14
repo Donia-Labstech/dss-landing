@@ -1,9 +1,9 @@
 {
- "version": "2026.12.13.3",
+ "version": "2026.12.14.1",
  "url": "DSS_UPDATE.zip",
- "sha256": "1ed419b94906366010b989629f9b60817150fda6a4b9d5cad29fad5e50910c35",
- "sig": "fM1lpGd+eMey+on9llFMyg/Dxx6waBaZvANuW+Us2Kj9vY1WBTswwsyTfSs1dA0+ab7AqRtDp1HWWupuDHlCAQ==",
+ "sha256": "d05b44e56dcc29d758911bd9313d21d54718f790bc0f6022a99e4cf9f6fcf22d",
+ "sig": "v/eqvaCag7UY/G9Ji54k2V862txWNLXDd6XqaoDp8gkaHdGgVmOy+sMLf/gigUpjyXSvUfUuGrdCrY03tFjQCg==",
  "min_runtime": 1,
- "notes": "statistics and reports fix",
+ "notes": "clearer UI for desktop and phone",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
