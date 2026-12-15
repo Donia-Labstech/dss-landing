@@ -1,9 +1,9 @@
 {
- "version": "2026.12.14.3",
+ "version": "2026.12.15.1",
  "url": "DSS_UPDATE.zip",
- "sha256": "2fcb6e73f2222713305a5d4c06cb709eb71753239aadc6e925cd1c13e2735dff",
- "sig": "4+LH5P18OtCDH+uiL0QzKNz4MI+jIfBLBQYPVsEBCZL1xtuM/tW32cxbjdatzb2gScq/Ky1PsaEwlM7chNE0BQ==",
+ "sha256": "46191f1f439bd09f9837d8257fe81ddf06dd4679d72f4b55c2108ce1ce482ba9",
+ "sig": "YhLRcE01t2GuQqDQjwJJvlxH27G+1vny51pb9HrLHYU/KzFMUZ7UqauMEcu9eyE9KYekpgphk8ZlNGIJAdzZCg==",
  "min_runtime": 1,
- "notes": "card scan fix, counsellor absence button, report export layout",
+ "notes": "results import, talking display, awards podium",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
