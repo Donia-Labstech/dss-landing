@@ -1,9 +1,9 @@
 {
- "version": "2026.12.15.3",
+ "version": "2026.12.15.4",
  "url": "DSS_UPDATE.zip",
- "sha256": "46e044a9c912bc2162b2a84a853f2b3fc9ee287aa09f925dbc2dfeb2db4b9b64",
- "sig": "GeW6w1BbughUhywFMuOpLc9kf8ZDGMYlM+8CD+OZSzRUTdTxugcwG+I6e7OlFk5upQCCnLM5wgYO9mlKRvXnAg==",
+ "sha256": "ef8391e20f8a788eab93dae3a2e3ac1d8b9c3c490c8406c1b72741ad155d3fbb",
+ "sig": "xX1IaHhQWIF0VSAyzK6DaqczUMS6OO+X9V9NDDy+ZAiXlN+tPzpU83Mffib5RlKJL3Y3vP90PADBRMlPFzPyAg==",
  "min_runtime": 1,
- "notes": "import summary and diagnostics",
+ "notes": "year compare fix",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
