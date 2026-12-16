@@ -1,9 +1,9 @@
 {
- "version": "2026.12.15.4",
+ "version": "2026.12.15.5",
  "url": "DSS_UPDATE.zip",
- "sha256": "ef8391e20f8a788eab93dae3a2e3ac1d8b9c3c490c8406c1b72741ad155d3fbb",
- "sig": "xX1IaHhQWIF0VSAyzK6DaqczUMS6OO+X9V9NDDy+ZAiXlN+tPzpU83Mffib5RlKJL3Y3vP90PADBRMlPFzPyAg==",
+ "sha256": "0ac2478f4bbe93aa74eaf0ab451bd5fb1b56b60efa7509749bddeddd63f402cb",
+ "sig": "KltLk0A4yFqd5FoiPyF56Ls6tLSRlYwRRfjsXDFOv7NUexY4uEYaKs22mbNGO7TcKIlZFCa2Qj7kuzeFBlAUBA==",
  "min_runtime": 1,
- "notes": "year compare fix",
+ "notes": "results printing centre",
  "installer_url": "https://donia-labstech.github.io/dss-landing/get/"
 }
